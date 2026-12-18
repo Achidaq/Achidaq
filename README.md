@@ -26,6 +26,10 @@ TypeScript · JavaScript · React · Python · Flask · SQL · WebRTC
 - [Fake-news classification](https://github.com/Achidaq/fake-news) — a learning fork of [lutzhamel/fake-news](https://github.com/lutzhamel/fake-news), not new research results.
 - DeepSeek [V3](https://github.com/deepseek-ai/DeepSeek-V3), [VL2](https://github.com/deepseek-ai/DeepSeek-VL2), and [R1](https://github.com/deepseek-ai/DeepSeek-R1) — upstream research references, not models I developed.
 
+## Certifications
+
+- [Introduction to Cybersecurity Awareness](https://www.life-global.org/certificate/f92fd65d-6f00-4adc-a3db-448d47445226) — HP LIFE (HP Foundation), December 2026. Certificate of completion covering common cybersecurity threats and basic online data protection.
+
 ## Opportunities
 
 Interested in software-development opportunities, especially full-stack application work. The case studies above are the best starting point for reviewing my projects and their current scope.
